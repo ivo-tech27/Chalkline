@@ -1,6 +1,6 @@
 {
  "version": "2026-11-24-cfp13",
- "updated": "2026-11-25T20:27:33Z",
+ "updated": "2026-11-27T19:55:44Z",
  "poll": {
   "source": "CFP",
   "name": "CFP Rankings",
@@ -82,7 +82,7 @@
    "id": "ttu",
    "rank": 11,
    "prev": 12,
-   "w": 10,
+   "w": 11,
    "l": 1
   },
   {
@@ -304,7 +304,7 @@
    "l": 4
   },
   "ttu": {
-   "w": 10,
+   "w": 11,
    "l": 1
   },
   "arizona": {
@@ -413,7 +413,7 @@
   },
   "tcu": {
    "w": 5,
-   "l": 6
+   "l": 7
   },
   "kansas": {
    "w": 4,
@@ -531,10 +531,6 @@
    "w": 9,
    "l": 2
   },
-  "merrimack": {
-   "w": 4,
-   "l": 6
-  },
   "houston": {
    "w": 8,
    "l": 3
@@ -569,159 +565,6 @@
   }
  },
  "games": [
-  {
-   "week": 10,
-   "a": "arizona",
-   "as": 29,
-   "b": "tcu",
-   "bs": 28,
-   "ot": false,
-   "note": "At Arizona"
-  },
-  {
-   "week": 10,
-   "a": "nd",
-   "as": 31,
-   "b": "miami",
-   "bs": 24,
-   "ot": false,
-   "note": "At Notre Dame"
-  },
-  {
-   "week": 10,
-   "a": "georgia",
-   "as": 42,
-   "b": "olemiss",
-   "bs": 7,
-   "ot": false,
-   "note": "At Ole Miss"
-  },
-  {
-   "week": 10,
-   "a": "utah",
-   "as": 28,
-   "b": "byu",
-   "bs": 20,
-   "ot": false,
-   "note": "At Utah"
-  },
-  {
-   "week": 10,
-   "a": "alabama",
-   "as": 31,
-   "b": "lsu",
-   "bs": 13,
-   "ot": false,
-   "note": "At LSU"
-  },
-  {
-   "week": 10,
-   "a": "tenn",
-   "as": 34,
-   "b": "kentucky",
-   "bs": 6,
-   "ot": false,
-   "note": "At Tennessee"
-  },
-  {
-   "week": 10,
-   "a": "texas",
-   "as": 34,
-   "b": "mizzou",
-   "bs": 20,
-   "ot": false,
-   "note": "At Missouri"
-  },
-  {
-   "week": 10,
-   "a": "ucla",
-   "as": 34,
-   "b": "minn",
-   "bs": 20,
-   "ot": false,
-   "note": "At Minnesota"
-  },
-  {
-   "week": 10,
-   "a": "oregon",
-   "as": 41,
-   "b": "ohiost",
-   "bs": 28,
-   "ot": false,
-   "note": "At Ohio State"
-  },
-  {
-   "week": 10,
-   "a": "ttu",
-   "as": 53,
-   "b": "wvu",
-   "bs": 48,
-   "ot": false,
-   "note": "At Texas Tech"
-  },
-  {
-   "week": 10,
-   "a": "wake",
-   "as": 77,
-   "b": "merrimack",
-   "bs": 0,
-   "ot": false,
-   "note": "At Wake Forest"
-  },
-  {
-   "week": 10,
-   "a": "houston",
-   "as": 31,
-   "b": "cincy",
-   "bs": 24,
-   "ot": false,
-   "note": "At Houston"
-  },
-  {
-   "week": 10,
-   "a": "iowa",
-   "as": 24,
-   "b": "nw",
-   "bs": 10,
-   "ot": false,
-   "note": "At Northwestern"
-  },
-  {
-   "week": 10,
-   "a": "scar",
-   "as": 17,
-   "b": "tamu",
-   "bs": 9,
-   "ot": false,
-   "note": "At South Carolina"
-  },
-  {
-   "week": 10,
-   "a": "oklahoma",
-   "as": 23,
-   "b": "florida",
-   "bs": 7,
-   "ot": false,
-   "note": "At Florida"
-  },
-  {
-   "week": 10,
-   "a": "boise",
-   "as": 64,
-   "b": "csu",
-   "bs": 38,
-   "ot": false,
-   "note": "At Colorado State"
-  },
-  {
-   "week": 10,
-   "a": "okst",
-   "as": 66,
-   "b": "ksu",
-   "bs": 28,
-   "ot": false,
-   "note": "At Kansas State"
-  },
   {
    "week": 11,
    "a": "ucla",
@@ -1135,33 +978,18 @@
    "bs": 27,
    "ot": true,
    "note": "At Arizona State"
+  },
+  {
+   "week": 13,
+   "a": "ttu",
+   "as": 48,
+   "b": "tcu",
+   "bs": 27,
+   "ot": false,
+   "note": "At Texas Tech"
   }
  ],
  "upcoming": [
-  {
-   "week": 13,
-   "date": "2026-11-27T01:00Z",
-   "away": "tcu",
-   "home": "ttu",
-   "neutral": false,
-   "tv": "ESPN"
-  },
-  {
-   "week": 13,
-   "date": "2026-11-27T17:00Z",
-   "away": "nebraska",
-   "home": "iowa",
-   "neutral": false,
-   "tv": "CBS"
-  },
-  {
-   "week": 13,
-   "date": "2026-11-27T17:00Z",
-   "away": "msst",
-   "home": "olemiss",
-   "neutral": false,
-   "tv": "ABC"
-  },
   {
    "week": 13,
    "date": "2026-11-27T20:30Z",
@@ -1324,15 +1152,6 @@
   }
  ],
  "extraTeams": [
-  {
-   "id": "merrimack",
-   "name": "Merrimack",
-   "abbr": "MRMK",
-   "mascot": "Warriors",
-   "conf": "IND",
-   "c1": "#000000",
-   "c2": "#dddddd"
-  },
   {
    "id": "wofford",
    "name": "Wofford",
