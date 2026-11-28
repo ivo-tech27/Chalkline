@@ -1,6 +1,6 @@
 {
  "version": "2026-11-24-cfp13",
- "updated": "2026-11-27T19:55:44Z",
+ "updated": "2026-11-28T18:53:45Z",
  "poll": {
   "source": "CFP",
   "name": "CFP Rankings",
@@ -19,14 +19,14 @@
    "id": "utah",
    "rank": 2,
    "prev": 2,
-   "w": 11,
+   "w": 12,
    "l": 0
   },
   {
    "id": "texas",
    "rank": 3,
    "prev": 5,
-   "w": 9,
+   "w": 10,
    "l": 2
   },
   {
@@ -96,7 +96,7 @@
    "id": "iowa",
    "rank": 13,
    "prev": 15,
-   "w": 9,
+   "w": 10,
    "l": 2
   },
   {
@@ -145,7 +145,7 @@
    "id": "florida",
    "rank": 20,
    "prev": 24,
-   "w": 7,
+   "w": 8,
    "l": 4
   },
   {
@@ -159,7 +159,7 @@
    "id": "olemiss",
    "rank": 22,
    "prev": 25,
-   "w": 7,
+   "w": 8,
    "l": 4
   },
   {
@@ -181,7 +181,7 @@
    "rank": 25,
    "prev": 0,
    "w": 7,
-   "l": 4
+   "l": 5
   }
  ],
  "others": [
@@ -248,7 +248,7 @@
    "l": 1
   },
   "florida": {
-   "w": 7,
+   "w": 8,
    "l": 4
   },
   "indiana": {
@@ -257,7 +257,7 @@
   },
   "minn": {
    "w": 6,
-   "l": 5
+   "l": 6
   },
   "navy": {
    "w": 4,
@@ -272,7 +272,7 @@
    "l": 5
   },
   "utah": {
-   "w": 11,
+   "w": 12,
    "l": 0
   },
   "ucla": {
@@ -288,15 +288,15 @@
    "l": 5
   },
   "texas": {
-   "w": 9,
+   "w": 10,
    "l": 2
   },
   "msst": {
    "w": 5,
-   "l": 6
+   "l": 7
   },
   "olemiss": {
-   "w": 7,
+   "w": 8,
    "l": 4
   },
   "auburn": {
@@ -356,11 +356,11 @@
    "l": 4
   },
   "iowa": {
-   "w": 9,
+   "w": 10,
    "l": 2
   },
   "wisc": {
-   "w": 7,
+   "w": 8,
    "l": 4
   },
   "ncst": {
@@ -432,7 +432,7 @@
    "l": 1
   },
   "unm": {
-   "w": 9,
+   "w": 10,
    "l": 2
   },
   "oklahoma": {
@@ -453,11 +453,11 @@
   },
   "appst": {
    "w": 7,
-   "l": 4
+   "l": 5
   },
   "fsu": {
    "w": 5,
-   "l": 6
+   "l": 7
   },
   "clemson": {
    "w": 7,
@@ -481,7 +481,7 @@
   },
   "nebraska": {
    "w": 7,
-   "l": 4
+   "l": 5
   },
   "washington": {
    "w": 7,
@@ -489,7 +489,7 @@
   },
   "memphis": {
    "w": 8,
-   "l": 3
+   "l": 4
   },
   "army": {
    "w": 5,
@@ -508,11 +508,11 @@
    "l": 5
   },
   "toledo": {
-   "w": 9,
+   "w": 10,
    "l": 2
   },
   "utsa": {
-   "w": 9,
+   "w": 10,
    "l": 2
   },
   "vt": {
@@ -521,7 +521,7 @@
   },
   "tamu": {
    "w": 4,
-   "l": 7
+   "l": 8
   },
   "lsu": {
    "w": 6,
@@ -553,7 +553,7 @@
   },
   "wvu": {
    "w": 5,
-   "l": 6
+   "l": 7
   },
   "wofford": {
    "w": 5,
@@ -987,65 +987,54 @@
    "bs": 27,
    "ot": false,
    "note": "At Texas Tech"
+  },
+  {
+   "week": 13,
+   "a": "utah",
+   "as": 52,
+   "b": "wvu",
+   "bs": 28,
+   "ot": false,
+   "note": "At Utah"
+  },
+  {
+   "week": 13,
+   "a": "texas",
+   "as": 16,
+   "b": "tamu",
+   "bs": 6,
+   "ot": false,
+   "note": "At Texas A&M"
+  },
+  {
+   "week": 13,
+   "a": "iowa",
+   "as": 31,
+   "b": "nebraska",
+   "bs": 7,
+   "ot": false,
+   "note": "At Iowa"
+  },
+  {
+   "week": 13,
+   "a": "florida",
+   "as": 26,
+   "b": "fsu",
+   "bs": 10,
+   "ot": false,
+   "note": "At Florida State"
+  },
+  {
+   "week": 13,
+   "a": "olemiss",
+   "as": 41,
+   "b": "msst",
+   "bs": 17,
+   "ot": false,
+   "note": "At Ole Miss"
   }
  ],
  "upcoming": [
-  {
-   "week": 13,
-   "date": "2026-11-27T20:30Z",
-   "away": "florida",
-   "home": "fsu",
-   "neutral": false,
-   "tv": "ABC"
-  },
-  {
-   "week": 13,
-   "date": "2026-11-28T00:30Z",
-   "away": "texas",
-   "home": "tamu",
-   "neutral": false,
-   "tv": "ABC"
-  },
-  {
-   "week": 13,
-   "date": "2026-11-28T02:00Z",
-   "away": "wvu",
-   "home": "utah",
-   "neutral": false,
-   "tv": "Fox"
-  },
-  {
-   "week": 13,
-   "date": "2026-11-28T17:00Z",
-   "away": "nd",
-   "home": "cuse",
-   "neutral": false,
-   "tv": "ABC"
-  },
-  {
-   "week": 13,
-   "date": "2026-11-28T17:00Z",
-   "away": "bc",
-   "home": "miami",
-   "neutral": false,
-   "tv": "ESPN"
-  },
-  {
-   "week": 13,
-   "date": "2026-11-28T17:00Z",
-   "away": "louisville",
-   "home": "kentucky",
-   "neutral": false,
-   "tv": "ESPN2"
-  },
-  {
-   "week": 13,
-   "date": "2026-11-28T17:00Z",
-   "away": "michigan",
-   "home": "ohiost",
-   "neutral": false,
-   "tv": "Fox"
-  },
   {
    "week": 13,
    "date": "2026-11-28T20:00Z",
