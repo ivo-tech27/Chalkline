@@ -1,11 +1,11 @@
 {
- "version": "2026-11-24-cfp13",
- "updated": "2026-11-29T19:12:50Z",
+ "version": "2026-12-01-cfp14",
+ "updated": "2026-12-02T08:56:28Z",
  "poll": {
   "source": "CFP",
   "name": "CFP Rankings",
-  "released": "2026-11-24",
-  "week": 13
+  "released": "2026-12-01",
+  "week": 14
  },
  "top25": [
   {
@@ -25,188 +25,188 @@
   {
    "id": "texas",
    "rank": 3,
-   "prev": 5,
+   "prev": 3,
    "w": 10,
    "l": 2
   },
   {
    "id": "nd",
    "rank": 4,
-   "prev": 6,
+   "prev": 4,
    "w": 11,
    "l": 1
   },
   {
    "id": "tenn",
    "rank": 5,
-   "prev": 9,
+   "prev": 5,
    "w": 10,
    "l": 2
   },
   {
-   "id": "alabama",
-   "rank": 6,
-   "prev": 3,
-   "w": 9,
-   "l": 3
-  },
-  {
    "id": "miami",
-   "rank": 7,
+   "rank": 6,
    "prev": 7,
    "w": 11,
    "l": 1
   },
   {
    "id": "wake",
-   "rank": 8,
-   "prev": 11,
+   "rank": 7,
+   "prev": 8,
    "w": 11,
    "l": 1
   },
   {
-   "id": "ucla",
-   "rank": 9,
-   "prev": 4,
-   "w": 10,
-   "l": 2
-  },
-  {
    "id": "byu",
-   "rank": 10,
+   "rank": 8,
    "prev": 10,
    "w": 10,
    "l": 2
   },
   {
    "id": "ttu",
-   "rank": 11,
-   "prev": 12,
+   "rank": 9,
+   "prev": 11,
    "w": 11,
    "l": 1
   },
   {
-   "id": "oregon",
-   "rank": 12,
-   "prev": 13,
-   "w": 8,
-   "l": 4
-  },
-  {
    "id": "iowa",
-   "rank": 13,
-   "prev": 15,
+   "rank": 10,
+   "prev": 13,
    "w": 10,
    "l": 2
   },
   {
    "id": "indiana",
-   "rank": 14,
-   "prev": 8,
+   "rank": 11,
+   "prev": 14,
    "w": 10,
    "l": 2
   },
   {
    "id": "usc",
-   "rank": 15,
-   "prev": 18,
+   "rank": 12,
+   "prev": 15,
    "w": 9,
    "l": 3
+  },
+  {
+   "id": "alabama",
+   "rank": 13,
+   "prev": 6,
+   "w": 9,
+   "l": 3
+  },
+  {
+   "id": "ucla",
+   "rank": 14,
+   "prev": 9,
+   "w": 10,
+   "l": 2
+  },
+  {
+   "id": "oklahoma",
+   "rank": 15,
+   "prev": 17,
+   "w": 8,
+   "l": 4
   },
   {
    "id": "arizona",
    "rank": 16,
-   "prev": 19,
+   "prev": 16,
    "w": 9,
    "l": 3
   },
   {
-   "id": "oklahoma",
+   "id": "oregon",
    "rank": 17,
-   "prev": 22,
+   "prev": 12,
    "w": 8,
    "l": 4
   },
   {
    "id": "houston",
    "rank": 18,
-   "prev": 20,
+   "prev": 18,
    "w": 9,
    "l": 3
   },
   {
-   "id": "louisville",
-   "rank": 19,
-   "prev": 23,
-   "w": 8,
-   "l": 4
-  },
-  {
    "id": "florida",
-   "rank": 20,
-   "prev": 24,
+   "rank": 19,
+   "prev": 20,
    "w": 8,
    "l": 4
   },
   {
    "id": "ohiost",
-   "rank": 21,
-   "prev": 14,
+   "rank": 20,
+   "prev": 21,
    "w": 8,
    "l": 4
   },
   {
    "id": "olemiss",
-   "rank": 22,
-   "prev": 25,
+   "rank": 21,
+   "prev": 22,
    "w": 8,
    "l": 4
   },
   {
-   "id": "mizzou",
-   "rank": 23,
-   "prev": 0,
-   "w": 7,
-   "l": 5
+   "id": "washington",
+   "rank": 22,
+   "prev": 24,
+   "w": 8,
+   "l": 4
   },
   {
-   "id": "washington",
+   "id": "auburn",
+   "rank": 23,
+   "prev": 0,
+   "w": 8,
+   "l": 4
+  },
+  {
+   "id": "kentucky",
    "rank": 24,
    "prev": 0,
    "w": 8,
    "l": 4
   },
   {
-   "id": "nebraska",
+   "id": "wisc",
    "rank": 25,
    "prev": 0,
-   "w": 7,
-   "l": 5
+   "w": 8,
+   "l": 4
   }
  ],
  "others": [
   {
-   "id": "kentucky",
+   "id": "louisville",
    "pts": 0,
-   "prev": 16,
+   "prev": 19,
    "w": 8,
    "l": 4,
    "dropped": true
   },
   {
-   "id": "boise",
+   "id": "mizzou",
    "pts": 0,
-   "prev": 17,
-   "w": 10,
-   "l": 2,
+   "prev": 23,
+   "w": 7,
+   "l": 5,
    "dropped": true
   },
   {
-   "id": "scar",
+   "id": "nebraska",
    "pts": 0,
-   "prev": 21,
-   "w": 6,
-   "l": 6,
+   "prev": 25,
+   "w": 7,
+   "l": 5,
    "dropped": true
   }
  ],
@@ -1185,6 +1185,15 @@
    "bs": 28,
    "ot": false,
    "note": "At Colorado State"
+  },
+  {
+   "week": 13,
+   "a": "wisc",
+   "as": 28,
+   "b": "minn",
+   "bs": 5,
+   "ot": false,
+   "note": "At Wisconsin"
   }
  ],
  "upcoming": [
@@ -1195,14 +1204,6 @@
    "home": "utah",
    "neutral": true,
    "tv": "ABC"
-  },
-  {
-   "week": 14,
-   "date": "2026-12-05T01:00Z",
-   "away": "sdsu",
-   "home": "boise",
-   "neutral": false,
-   "tv": "CBS"
   },
   {
    "week": 14,
@@ -1223,8 +1224,8 @@
   {
    "week": 14,
    "date": "2026-12-06T01:00Z",
-   "away": "indiana",
-   "home": "ucla",
+   "away": "ucla",
+   "home": "indiana",
    "neutral": true,
    "tv": "Fox"
   }
