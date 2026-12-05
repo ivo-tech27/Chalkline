@@ -1,6 +1,6 @@
 {
  "version": "2026-12-01-cfp14",
- "updated": "2026-12-02T08:56:28Z",
+ "updated": "2026-12-05T19:13:42Z",
  "poll": {
   "source": "CFP",
   "name": "CFP Rankings",
@@ -19,7 +19,7 @@
    "id": "utah",
    "rank": 2,
    "prev": 2,
-   "w": 12,
+   "w": 13,
    "l": 0
   },
   {
@@ -69,7 +69,7 @@
    "rank": 9,
    "prev": 11,
    "w": 11,
-   "l": 1
+   "l": 2
   },
   {
    "id": "iowa",
@@ -272,7 +272,7 @@
    "l": 6
   },
   "utah": {
-   "w": 12,
+   "w": 13,
    "l": 0
   },
   "ucla": {
@@ -305,7 +305,7 @@
   },
   "ttu": {
    "w": 11,
-   "l": 1
+   "l": 2
   },
   "arizona": {
    "w": 9,
@@ -336,7 +336,7 @@
    "l": 5
   },
   "boise": {
-   "w": 10,
+   "w": 11,
    "l": 2
   },
   "arkansas": {
@@ -429,10 +429,10 @@
   },
   "liberty": {
    "w": 11,
-   "l": 1
+   "l": 2
   },
   "unm": {
-   "w": 10,
+   "w": 11,
    "l": 2
   },
   "oklahoma": {
@@ -465,7 +465,7 @@
   },
   "sdsu": {
    "w": 6,
-   "l": 6
+   "l": 7
   },
   "wsu": {
    "w": 3,
@@ -565,195 +565,6 @@
   }
  },
  "games": [
-  {
-   "week": 11,
-   "a": "ucla",
-   "as": 22,
-   "b": "illinois",
-   "bs": 14,
-   "ot": false,
-   "note": "At UCLA"
-  },
-  {
-   "week": 11,
-   "a": "colorado",
-   "as": 42,
-   "b": "houston",
-   "bs": 32,
-   "ot": false,
-   "note": "At Colorado"
-  },
-  {
-   "week": 11,
-   "a": "georgia",
-   "as": 48,
-   "b": "mizzou",
-   "bs": 21,
-   "ot": false,
-   "note": "At Georgia"
-  },
-  {
-   "week": 11,
-   "a": "utah",
-   "as": 40,
-   "b": "arizona",
-   "bs": 39,
-   "ot": false,
-   "note": "At Arizona"
-  },
-  {
-   "week": 11,
-   "a": "alabama",
-   "as": 21,
-   "b": "vandy",
-   "bs": 6,
-   "ot": false,
-   "note": "At Vanderbilt"
-  },
-  {
-   "week": 11,
-   "a": "nd",
-   "as": 41,
-   "b": "bc",
-   "bs": 7,
-   "ot": false,
-   "note": "At Notre Dame"
-  },
-  {
-   "week": 11,
-   "a": "texas",
-   "as": 22,
-   "b": "lsu",
-   "bs": 21,
-   "ot": false,
-   "note": "At LSU"
-  },
-  {
-   "week": 11,
-   "a": "miami",
-   "as": 36,
-   "b": "duke",
-   "bs": 25,
-   "ot": false,
-   "note": "At Miami"
-  },
-  {
-   "week": 11,
-   "a": "tenn",
-   "as": 22,
-   "b": "tamu",
-   "bs": 7,
-   "ot": false,
-   "note": "At Texas A&M"
-  },
-  {
-   "week": 11,
-   "a": "indiana",
-   "as": 27,
-   "b": "usc",
-   "bs": 13,
-   "ot": false,
-   "note": "At Indiana"
-  },
-  {
-   "week": 11,
-   "a": "byu",
-   "as": 28,
-   "b": "baylor",
-   "bs": 7,
-   "ot": false,
-   "note": "At BYU"
-  },
-  {
-   "week": 11,
-   "a": "florida",
-   "as": 21,
-   "b": "kentucky",
-   "bs": 14,
-   "ot": false,
-   "note": "At Kentucky"
-  },
-  {
-   "week": 11,
-   "a": "ttu",
-   "as": 52,
-   "b": "okst",
-   "bs": 27,
-   "ot": false,
-   "note": "At Oklahoma State"
-  },
-  {
-   "week": 11,
-   "a": "wake",
-   "as": 49,
-   "b": "smu",
-   "bs": 7,
-   "ot": false,
-   "note": "At SMU"
-  },
-  {
-   "week": 11,
-   "a": "iowa",
-   "as": 28,
-   "b": "purdue",
-   "bs": 7,
-   "ot": false,
-   "note": "At Iowa"
-  },
-  {
-   "week": 11,
-   "a": "oregon",
-   "as": 31,
-   "b": "michigan",
-   "bs": 7,
-   "ot": false,
-   "note": "At Oregon"
-  },
-  {
-   "week": 11,
-   "a": "arkansas",
-   "as": 34,
-   "b": "scar",
-   "bs": 6,
-   "ot": false,
-   "note": "At Arkansas"
-  },
-  {
-   "week": 11,
-   "a": "ohiost",
-   "as": 28,
-   "b": "nw",
-   "bs": 19,
-   "ot": false,
-   "note": "At Ohio State"
-  },
-  {
-   "week": 11,
-   "a": "boise",
-   "as": 46,
-   "b": "orst",
-   "bs": 41,
-   "ot": false,
-   "note": "At Boise State"
-  },
-  {
-   "week": 11,
-   "a": "oklahoma",
-   "as": 24,
-   "b": "olemiss",
-   "bs": 17,
-   "ot": false,
-   "note": "At Oklahoma"
-  },
-  {
-   "week": 11,
-   "a": "louisville",
-   "as": 16,
-   "b": "unc",
-   "bs": 14,
-   "ot": false,
-   "note": "At North Carolina"
-  },
   {
    "week": 12,
    "a": "oregon",
@@ -1194,25 +1005,18 @@
    "bs": 5,
    "ot": false,
    "note": "At Wisconsin"
+  },
+  {
+   "week": 14,
+   "a": "utah",
+   "as": 34,
+   "b": "ttu",
+   "bs": 33,
+   "ot": false,
+   "note": ""
   }
  ],
  "upcoming": [
-  {
-   "week": 14,
-   "date": "2026-12-05T01:00Z",
-   "away": "ttu",
-   "home": "utah",
-   "neutral": true,
-   "tv": "ABC"
-  },
-  {
-   "week": 14,
-   "date": "2026-12-05T17:00Z",
-   "away": "wake",
-   "home": "miami",
-   "neutral": true,
-   "tv": "ABC"
-  },
   {
    "week": 14,
    "date": "2026-12-05T21:00Z",
