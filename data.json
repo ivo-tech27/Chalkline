@@ -1,6 +1,6 @@
 {
  "version": "2026-12-06-cfp15",
- "updated": "2026-12-06T19:15:08Z",
+ "updated": "2026-12-10T01:28:20Z",
  "poll": {
   "source": "CFP",
   "name": "CFP Rankings",
@@ -1018,7 +1018,24 @@
    "note": ""
   }
  ],
- "upcoming": [],
+ "upcoming": [
+  {
+   "week": 1,
+   "date": "2026-12-18T19:30Z",
+   "away": "cincy",
+   "home": "alabama",
+   "neutral": true,
+   "tv": "ESPN"
+  },
+  {
+   "week": 1,
+   "date": "2026-12-19T01:00Z",
+   "away": "indiana",
+   "home": "byu",
+   "neutral": false,
+   "tv": "ESPN"
+  }
+ ],
  "extraTeams": [
   {
    "id": "wofford",
