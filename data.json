@@ -1,6 +1,6 @@
 {
  "version": "2026-12-06-cfp15",
- "updated": "2026-12-10T01:28:20Z",
+ "updated": "2026-12-11T04:22:05Z",
  "poll": {
   "source": "CFP",
   "name": "CFP Rankings",
@@ -1034,6 +1034,30 @@
    "home": "byu",
    "neutral": false,
    "tv": "ESPN"
+  },
+  {
+   "week": 1,
+   "date": "2026-12-19T17:00Z",
+   "away": "iowa",
+   "home": "tenn",
+   "neutral": false,
+   "tv": "ABC"
+  },
+  {
+   "week": 1,
+   "date": "2026-12-19T20:30Z",
+   "away": "boise",
+   "home": "texas",
+   "neutral": false,
+   "tv": "TNT"
+  },
+  {
+   "week": 1,
+   "date": "2026-12-20T00:30Z",
+   "away": "ttu",
+   "home": "miami",
+   "neutral": false,
+   "tv": "TNT"
   }
  ],
  "extraTeams": [
