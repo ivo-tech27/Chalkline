@@ -1,6 +1,6 @@
 {
  "version": "2026-12-06-cfp15",
- "updated": "2026-12-17T17:12:15Z",
+ "updated": "2026-12-19T15:52:45Z",
  "poll": {
   "source": "CFP",
   "name": "CFP Rankings",
@@ -61,7 +61,7 @@
    "id": "byu",
    "rank": 8,
    "prev": 8,
-   "w": 10,
+   "w": 11,
    "l": 2
   },
   {
@@ -69,7 +69,7 @@
    "rank": 9,
    "prev": 11,
    "w": 11,
-   "l": 2
+   "l": 3
   },
   {
    "id": "ttu",
@@ -96,7 +96,7 @@
    "id": "alabama",
    "rank": 13,
    "prev": 13,
-   "w": 9,
+   "w": 10,
    "l": 3
   },
   {
@@ -228,7 +228,7 @@
   },
   "indiana": {
    "w": 11,
-   "l": 2
+   "l": 3
   },
   "minn": {
    "w": 6,
@@ -244,7 +244,7 @@
   },
   "cincy": {
    "w": 6,
-   "l": 6
+   "l": 7
   },
   "utah": {
    "w": 13,
@@ -255,7 +255,7 @@
    "l": 3
   },
   "byu": {
-   "w": 10,
+   "w": 11,
    "l": 2
   },
   "asu": {
@@ -503,7 +503,7 @@
    "l": 5
   },
   "alabama": {
-   "w": 9,
+   "w": 10,
    "l": 3
   },
   "houston": {
@@ -1019,22 +1019,6 @@
   }
  ],
  "upcoming": [
-  {
-   "week": 1,
-   "date": "2026-12-18T19:30Z",
-   "away": "cincy",
-   "home": "alabama",
-   "neutral": true,
-   "tv": "ESPN"
-  },
-  {
-   "week": 1,
-   "date": "2026-12-19T01:00Z",
-   "away": "indiana",
-   "home": "byu",
-   "neutral": false,
-   "tv": "ESPN"
-  },
   {
    "week": 1,
    "date": "2026-12-19T17:00Z",
