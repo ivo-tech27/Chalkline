@@ -1,6 +1,6 @@
 {
  "version": "2026-12-06-cfp15",
- "updated": "2026-12-19T15:52:45Z",
+ "updated": "2026-12-20T16:06:11Z",
  "poll": {
   "source": "CFP",
   "name": "CFP Rankings",
@@ -40,7 +40,7 @@
    "id": "texas",
    "rank": 5,
    "prev": 3,
-   "w": 10,
+   "w": 11,
    "l": 3
   },
   {
@@ -48,13 +48,13 @@
    "rank": 6,
    "prev": 5,
    "w": 10,
-   "l": 2
+   "l": 3
   },
   {
    "id": "miami",
    "rank": 7,
    "prev": 6,
-   "w": 11,
+   "w": 12,
    "l": 2
   },
   {
@@ -76,13 +76,13 @@
    "rank": 10,
    "prev": 9,
    "w": 11,
-   "l": 2
+   "l": 3
   },
   {
    "id": "iowa",
    "rank": 11,
    "prev": 10,
-   "w": 10,
+   "w": 11,
    "l": 2
   },
   {
@@ -207,7 +207,7 @@
    "l": 6
   },
   "miami": {
-   "w": 11,
+   "w": 12,
    "l": 2
   },
   "usc": {
@@ -263,7 +263,7 @@
    "l": 6
   },
   "texas": {
-   "w": 10,
+   "w": 11,
    "l": 3
   },
   "msst": {
@@ -280,7 +280,7 @@
   },
   "ttu": {
    "w": 11,
-   "l": 2
+   "l": 3
   },
   "arizona": {
    "w": 9,
@@ -312,7 +312,7 @@
   },
   "boise": {
    "w": 11,
-   "l": 2
+   "l": 3
   },
   "arkansas": {
    "w": 4,
@@ -331,7 +331,7 @@
    "l": 4
   },
   "iowa": {
-   "w": 10,
+   "w": 11,
    "l": 2
   },
   "wisc": {
@@ -516,7 +516,7 @@
   },
   "tenn": {
    "w": 10,
-   "l": 2
+   "l": 3
   },
   "kentucky": {
    "w": 8,
@@ -1021,35 +1021,19 @@
  "upcoming": [
   {
    "week": 1,
-   "date": "2026-12-19T17:00Z",
-   "away": "iowa",
-   "home": "tenn",
-   "neutral": false,
-   "tv": "ABC"
-  },
-  {
-   "week": 1,
-   "date": "2026-12-19T20:30Z",
-   "away": "boise",
-   "home": "texas",
-   "neutral": false,
-   "tv": "TNT"
-  },
-  {
-   "week": 1,
-   "date": "2026-12-20T00:30Z",
-   "away": "ttu",
-   "home": "miami",
-   "neutral": false,
-   "tv": "TNT"
-  },
-  {
-   "week": 1,
    "date": "2026-12-23T01:30Z",
    "away": "asu",
    "home": "washington",
    "neutral": true,
    "tv": "ESPN"
+  },
+  {
+   "week": 1,
+   "date": "2026-12-28T22:00Z",
+   "away": "duke",
+   "home": "arizona",
+   "neutral": true,
+   "tv": "CW"
   }
  ],
  "extraTeams": [
