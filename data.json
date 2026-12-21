@@ -1,6 +1,6 @@
 {
  "version": "2026-12-06-cfp15",
- "updated": "2026-12-20T16:06:11Z",
+ "updated": "2026-12-21T20:12:23Z",
  "poll": {
   "source": "CFP",
   "name": "CFP Rankings",
@@ -427,7 +427,7 @@
    "l": 9
   },
   "appst": {
-   "w": 7,
+   "w": 8,
    "l": 5
   },
   "fsu": {
@@ -1034,6 +1034,14 @@
    "home": "arizona",
    "neutral": true,
    "tv": "CW"
+  },
+  {
+   "week": 1,
+   "date": "2026-12-30T02:00Z",
+   "away": "houston",
+   "home": "oregon",
+   "neutral": true,
+   "tv": "ESPN"
   }
  ],
  "extraTeams": [
