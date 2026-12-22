@@ -1,6 +1,6 @@
 {
  "version": "2026-12-06-cfp15",
- "updated": "2026-12-21T20:12:23Z",
+ "updated": "2026-12-22T17:57:26Z",
  "poll": {
   "source": "CFP",
   "name": "CFP Rankings",
@@ -1042,6 +1042,30 @@
    "home": "oregon",
    "neutral": true,
    "tv": "ESPN"
+  },
+  {
+   "week": 1,
+   "date": "2026-12-30T16:30Z",
+   "away": "louisville",
+   "home": "auburn",
+   "neutral": true,
+   "tv": "ESPN"
+  },
+  {
+   "week": 1,
+   "date": "2026-12-30T20:00Z",
+   "away": "psu",
+   "home": "kentucky",
+   "neutral": true,
+   "tv": "ESPN"
+  },
+  {
+   "week": 1,
+   "date": "2026-12-31T00:30Z",
+   "away": "miami",
+   "home": "utah",
+   "neutral": true,
+   "tv": "TNT"
   }
  ],
  "extraTeams": [
