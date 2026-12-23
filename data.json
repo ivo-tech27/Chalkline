@@ -1,6 +1,6 @@
 {
  "version": "2026-12-06-cfp15",
- "updated": "2026-12-22T17:57:26Z",
+ "updated": "2026-12-23T17:53:10Z",
  "poll": {
   "source": "CFP",
   "name": "CFP Rankings",
@@ -159,7 +159,7 @@
    "id": "washington",
    "rank": 22,
    "prev": 22,
-   "w": 8,
+   "w": 9,
    "l": 4
   },
   {
@@ -260,7 +260,7 @@
   },
   "asu": {
    "w": 6,
-   "l": 6
+   "l": 7
   },
   "texas": {
    "w": 11,
@@ -459,7 +459,7 @@
    "l": 5
   },
   "washington": {
-   "w": 8,
+   "w": 9,
    "l": 4
   },
   "memphis": {
@@ -484,7 +484,7 @@
   },
   "toledo": {
    "w": 11,
-   "l": 2
+   "l": 3
   },
   "utsa": {
    "w": 11,
@@ -1021,14 +1021,6 @@
  "upcoming": [
   {
    "week": 1,
-   "date": "2026-12-23T01:30Z",
-   "away": "asu",
-   "home": "washington",
-   "neutral": true,
-   "tv": "ESPN"
-  },
-  {
-   "week": 1,
    "date": "2026-12-28T22:00Z",
    "away": "duke",
    "home": "arizona",
@@ -1066,6 +1058,30 @@
    "home": "utah",
    "neutral": true,
    "tv": "TNT"
+  },
+  {
+   "week": 1,
+   "date": "2026-12-31T17:00Z",
+   "away": "florida",
+   "home": "nebraska",
+   "neutral": true,
+   "tv": "ESPN"
+  },
+  {
+   "week": 1,
+   "date": "2026-12-31T19:00Z",
+   "away": "smu",
+   "home": "ucla",
+   "neutral": true,
+   "tv": "CBS"
+  },
+  {
+   "week": 1,
+   "date": "2026-12-31T20:45Z",
+   "away": "usc",
+   "home": "olemiss",
+   "neutral": true,
+   "tv": "ESPN"
   }
  ],
  "extraTeams": [
