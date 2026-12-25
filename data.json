@@ -1,6 +1,6 @@
 {
  "version": "2026-12-06-cfp15",
- "updated": "2026-12-24T17:41:51Z",
+ "updated": "2026-12-25T17:41:29Z",
  "poll": {
   "source": "CFP",
   "name": "CFP Rankings",
@@ -192,7 +192,7 @@
   },
   "tulane": {
    "w": 6,
-   "l": 6
+   "l": 7
   },
   "ucf": {
    "w": 6,
@@ -440,7 +440,7 @@
   },
   "sdsu": {
    "w": 6,
-   "l": 7
+   "l": 8
   },
   "wsu": {
    "w": 3,
@@ -471,7 +471,7 @@
    "l": 5
   },
   "unlv": {
-   "w": 8,
+   "w": 9,
    "l": 4
   },
   "fresno": {
@@ -1106,6 +1106,14 @@
    "home": "wake",
    "neutral": true,
    "tv": "ESPN"
+  },
+  {
+   "week": 1,
+   "date": "2027-01-02T17:00Z",
+   "away": "oklahoma",
+   "home": "wisc",
+   "neutral": true,
+   "tv": "ABC"
   }
  ],
  "extraTeams": [
