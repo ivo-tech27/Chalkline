@@ -1,6 +1,6 @@
 {
  "version": "2026-12-06-cfp15",
- "updated": "2026-12-29T18:46:56Z",
+ "updated": "2026-12-30T22:40:57Z",
  "poll": {
   "source": "CFP",
   "name": "CFP Rankings",
@@ -124,7 +124,7 @@
    "id": "oregon",
    "rank": 17,
    "prev": 17,
-   "w": 8,
+   "w": 9,
    "l": 4
   },
   {
@@ -132,7 +132,7 @@
    "rank": 18,
    "prev": 18,
    "w": 9,
-   "l": 3
+   "l": 4
   },
   {
    "id": "florida",
@@ -166,7 +166,7 @@
    "id": "auburn",
    "rank": 23,
    "prev": 23,
-   "w": 8,
+   "w": 9,
    "l": 4
   },
   {
@@ -275,7 +275,7 @@
    "l": 4
   },
   "auburn": {
-   "w": 8,
+   "w": 9,
    "l": 4
   },
   "ttu": {
@@ -303,7 +303,7 @@
    "l": 5
   },
   "oregon": {
-   "w": 8,
+   "w": 9,
    "l": 4
   },
   "nw": {
@@ -327,7 +327,7 @@
    "l": 6
   },
   "okst": {
-   "w": 8,
+   "w": 9,
    "l": 4
   },
   "iowa": {
@@ -380,7 +380,7 @@
   },
   "louisville": {
    "w": 8,
-   "l": 4
+   "l": 5
   },
   "stanford": {
    "w": 8,
@@ -415,7 +415,7 @@
    "l": 4
   },
   "scar": {
-   "w": 6,
+   "w": 7,
    "l": 6
   },
   "psu": {
@@ -436,7 +436,7 @@
   },
   "clemson": {
    "w": 8,
-   "l": 4
+   "l": 5
   },
   "sdsu": {
    "w": 6,
@@ -508,7 +508,7 @@
   },
   "houston": {
    "w": 9,
-   "l": 3
+   "l": 4
   },
   "vandy": {
    "w": 4,
@@ -1019,30 +1019,6 @@
   }
  ],
  "upcoming": [
-  {
-   "week": 1,
-   "date": "2026-12-30T02:00Z",
-   "away": "houston",
-   "home": "oregon",
-   "neutral": true,
-   "tv": "ESPN"
-  },
-  {
-   "week": 1,
-   "date": "2026-12-30T16:30Z",
-   "away": "louisville",
-   "home": "auburn",
-   "neutral": true,
-   "tv": "ESPN"
-  },
-  {
-   "week": 1,
-   "date": "2026-12-30T20:00Z",
-   "away": "psu",
-   "home": "kentucky",
-   "neutral": true,
-   "tv": "ESPN"
-  },
   {
    "week": 1,
    "date": "2026-12-31T00:30Z",
