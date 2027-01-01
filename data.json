@@ -1,6 +1,6 @@
 {
  "version": "2026-12-06-cfp15",
- "updated": "2026-12-31T18:40:13Z",
+ "updated": "2027-01-01T18:50:30Z",
  "poll": {
   "source": "CFP",
   "name": "CFP Rankings",
@@ -90,7 +90,7 @@
    "rank": 12,
    "prev": 12,
    "w": 9,
-   "l": 3
+   "l": 4
   },
   {
    "id": "alabama",
@@ -110,7 +110,7 @@
    "id": "ucla",
    "rank": 15,
    "prev": 14,
-   "w": 10,
+   "w": 11,
    "l": 3
   },
   {
@@ -139,7 +139,7 @@
    "rank": 19,
    "prev": 19,
    "w": 8,
-   "l": 4
+   "l": 5
   },
   {
    "id": "ohiost",
@@ -152,7 +152,7 @@
    "id": "olemiss",
    "rank": 21,
    "prev": 21,
-   "w": 8,
+   "w": 9,
    "l": 4
   },
   {
@@ -200,7 +200,7 @@
   },
   "baylor": {
    "w": 6,
-   "l": 6
+   "l": 7
   },
   "unc": {
    "w": 6,
@@ -212,7 +212,7 @@
   },
   "usc": {
    "w": 9,
-   "l": 3
+   "l": 4
   },
   "ohiost": {
    "w": 8,
@@ -224,7 +224,7 @@
   },
   "florida": {
    "w": 8,
-   "l": 4
+   "l": 5
   },
   "indiana": {
    "w": 11,
@@ -251,7 +251,7 @@
    "l": 0
   },
   "ucla": {
-   "w": 10,
+   "w": 11,
    "l": 3
   },
   "byu": {
@@ -271,7 +271,7 @@
    "l": 7
   },
   "olemiss": {
-   "w": 8,
+   "w": 9,
    "l": 4
   },
   "auburn": {
@@ -300,7 +300,7 @@
   },
   "smu": {
    "w": 7,
-   "l": 5
+   "l": 6
   },
   "oregon": {
    "w": 9,
@@ -319,7 +319,7 @@
    "l": 8
   },
   "mizzou": {
-   "w": 7,
+   "w": 8,
    "l": 5
   },
   "isu": {
@@ -455,7 +455,7 @@
    "l": 9
   },
   "nebraska": {
-   "w": 7,
+   "w": 8,
    "l": 5
   },
   "washington": {
@@ -1019,30 +1019,6 @@
   }
  ],
  "upcoming": [
-  {
-   "week": 1,
-   "date": "2026-12-31T19:00Z",
-   "away": "smu",
-   "home": "ucla",
-   "neutral": true,
-   "tv": "CBS"
-  },
-  {
-   "week": 1,
-   "date": "2026-12-31T20:45Z",
-   "away": "usc",
-   "home": "olemiss",
-   "neutral": true,
-   "tv": "ESPN"
-  },
-  {
-   "week": 1,
-   "date": "2027-01-01T17:00Z",
-   "away": "iowa",
-   "home": "nd",
-   "neutral": true,
-   "tv": "TNT"
-  },
   {
    "week": 1,
    "date": "2027-01-01T21:00Z",
